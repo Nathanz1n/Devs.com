@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "nathan",
+      "email": "vinicius.nathan1109@gmail.com",
+      "password_hash": "$2b$12$MCNtc7Smm1mHXAgQlIN6nODf5iCzHCIW7CVchbkCz.k88yTr6MNqK",
+      "created_at": "2026-05-25T13:12:35.797759",
+      "reset_code": null,
+      "reset_expiry": null
+    }
+  ]
+}

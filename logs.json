@@ -1,0 +1,67 @@
+{
+  "logs": [
+    {
+      "timestamp": "2026-05-25T13:13:15.760785",
+      "username": "nathan",
+      "cart": "RoverMAX",
+      "action": "register",
+      "data": {
+        "ip": "192.168.15.8"
+      }
+    },
+    {
+      "timestamp": "2026-05-25T13:13:20.238106",
+      "username": "nathan",
+      "cart": "RoverMAX",
+      "action": "ping",
+      "data": {
+        "result": "ok"
+      }
+    },
+    {
+      "timestamp": "2026-05-25T16:45:57.710498",
+      "username": "nathan",
+      "cart": "RoverMAX",
+      "action": "ping",
+      "data": {
+        "result": "ok"
+      }
+    },
+    {
+      "timestamp": "2026-05-25T16:46:43.930856",
+      "username": "nathan",
+      "cart": "RoverMAX",
+      "action": "ping",
+      "data": {
+        "result": "fail"
+      }
+    },
+    {
+      "timestamp": "2026-05-25T16:47:16.293789",
+      "username": "nathan",
+      "cart": "RoverMAX",
+      "action": "ping",
+      "data": {
+        "result": "ok"
+      }
+    },
+    {
+      "timestamp": "2026-05-25T16:56:17.777148",
+      "username": "nathan",
+      "cart": "RoverMAX",
+      "action": "ping",
+      "data": {
+        "result": "ok"
+      }
+    },
+    {
+      "timestamp": "2026-05-25T17:21:37.055150",
+      "username": "nathan",
+      "cart": "RoverMAX",
+      "action": "ping",
+      "data": {
+        "result": "ok"
+      }
+    }
+  ]
+}

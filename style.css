@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600&display=swap');
+
+:root {
+  --bg:        #080b14;
+  --bg2:       #0d1220;
+  --bg3:       #111827;
+  --accent:    #00d4ff;
+  --accent2:   #ff6b35;
+  --green:     #00ff88;
+  --red:       #ff3366;
+  --border:    rgba(0, 212, 255, 0.25);
+  --text:      #c8d8e8;
+  --text-muted:#5a7a9a;
+  --font-head: 'Orbitron', monospace;
+  --font-mono: 'Share Tech Mono', monospace;
+  --font-body: 'Rajdhani', sans-serif;
+  --glow:      0 0 20px rgba(0,212,255,0.4), 0 0 40px rgba(0,212,255,0.15);
+}
+
+/* Reset & base */
+html, body, [class*="css"] {
+  font-family: var(--font-body) !important;
+  background-color: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+/* Ocultar elementos padrão do Streamlit */
+#MainMenu, footer, header { visibility: hidden; }
+.block-container { padding-top: 1.5rem !important; max-width: 1100px; }
+
+/* ── Inputs ── */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+.stTextInput input {
+  background: var(--bg3) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--accent) !important;
+  font-family: var(--font-mono) !important;
+  border-radius: 6px !important;
+  letter-spacing: 1px;
+}
+input:focus { border-color: var(--accent) !important; box-shadow: var(--glow) !important; }
+
+/* ── Botões primários ── */
+.stButton > button {
+  background: transparent !important;
+  border: 1px solid var(--accent) !important;
+  color: var(--accent) !important;
+  font-family: var(--font-head) !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase;
+  border-radius: 4px !important;
+  padding: 0.55rem 1.5rem !important;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+.stButton > button:hover {
+  background: var(--accent) !important;
+  color: var(--bg) !important;
+  box-shadow: var(--glow);
+  transform: translateY(-1px);
+}
+
+/* ── Métricas ── */
+[data-testid="metric-container"] {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+}
+[data-testid="metric-container"] label {
+  font-family: var(--font-mono) !important;
+  color: var(--text-muted) !important;
+  font-size: 0.7rem !important;
+  letter-spacing: 2px;
+}
+[data-testid="metric-container"] [data-testid="metric-value"] {
+  font-family: var(--font-head) !important;
+  color: var(--accent) !important;
+  font-size: 1.6rem !important;
+}
+
+/* ── Sidebar ── */
+[data-testid="stSidebar"] {
+  background: var(--bg2) !important;
+  border-right: 1px solid var(--border) !important;
+}
+[data-testid="stSidebar"] * { color: var(--text) !important; }
+
+/* ── Selectbox ── */
+.stSelectbox select,
+[data-baseweb="select"] {
+  background: var(--bg3) !important;
+  border-color: var(--border) !important;
+  color: var(--accent) !important;
+  font-family: var(--font-mono) !important;
+}
+
+/* ── Tabelas ── */
+.stDataFrame { border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+
+/* ── Divider ── */
+hr { border-color: var(--border) !important; }
+
+/* ── Alertas ── */
+.stSuccess { background: rgba(0,255,136,0.1) !important; border-color: var(--green) !important; color: var(--green) !important; }
+.stError   { background: rgba(255,51,102,0.1) !important; border-color: var(--red) !important; color: var(--red) !important; }
+.stWarning { background: rgba(255,107,53,0.1) !important; border-color: var(--accent2) !important; }
+.stInfo    { background: rgba(0,212,255,0.08) !important; border-color: var(--accent) !important; }
